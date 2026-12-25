@@ -23,7 +23,7 @@ Versions below are the installed environment versions; runtime direct dependenci
 | pydantic-core | 2.50.1 | MIT |
 | Starlette | 1.10.0 | BSD-3-Clause |
 | defusedxml | 0.7.1 | PSF License |
-| dnspython | 2.9.0 | ISC |
+| dnspython | 2.9.2 | ISC |
 | pytest | 9.1.1 | MIT |
 | uvloop | 0.23.0 | MIT; Apache-2.0 alternative terms are also included upstream |
 | httptools | 0.9.0 | MIT; includes separately licensed vendored http-parser and llhttp components |

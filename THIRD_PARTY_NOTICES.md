@@ -16,32 +16,32 @@ Versions below are the installed environment versions; runtime direct dependenci
 
 | Component | Version | License |
 | --- | ---: | --- |
-| FastAPI | 0.162.0 | MIT |
-| Uvicorn | 0.54.0 | BSD-3-Clause |
-| HTTPX | 0.28.1 | BSD-3-Clause |
-| Pydantic | 2.14.1 | MIT |
-| pydantic-core | 2.50.1 | MIT |
-| Starlette | 1.10.0 | BSD-3-Clause |
+| FastAPI | 0.168.4 | MIT |
+| Uvicorn | 0.58.0 | BSD-3-Clause |
+| HTTPX | 0.29.0 | BSD-3-Clause |
+| Pydantic | 2.14.4 | MIT |
+| pydantic-core | 2.50.5 | MIT |
+| Starlette | 1.11.2 | BSD-3-Clause |
 | defusedxml | 0.7.1 | PSF License |
 | dnspython | 2.9.2 | ISC |
-| pytest | 9.1.1 | MIT |
-| uvloop | 0.23.0 | MIT; Apache-2.0 alternative terms are also included upstream |
+| pytest | 9.2.0 | MIT |
+| uvloop | 0.24.0 | MIT; Apache-2.0 alternative terms are also included upstream |
 | httptools | 0.9.0 | MIT; includes separately licensed vendored http-parser and llhttp components |
-| websockets | 17.3 | BSD-3-Clause |
+| websockets | 17.4 | BSD-3-Clause |
 | watchfiles | 1.3.0 | MIT |
-| PyYAML | 6.0.3 | MIT |
-| anyio | 4.15.1 | MIT |
-| click | 8.5.0 | BSD-3-Clause |
+| PyYAML | 6.0.5 | MIT |
+| anyio | 4.16.0 | MIT |
+| click | 8.5.1 | BSD-3-Clause |
 | h11 | 0.16.0 | MIT |
 | httpcore | 1.0.9 | BSD-3-Clause |
-| idna | 3.20 | BSD-3-Clause |
-| certifi | 2026.10.23 | MPL-2.0 |
+| idna | 3.22 | BSD-3-Clause |
+| certifi | 2026.11.20 | MPL-2.0 |
 | iniconfig | 2.3.1 | MIT |
-| packaging | 26.3 | Apache-2.0 or BSD-2-Clause |
+| packaging | 26.4 | Apache-2.0 or BSD-2-Clause |
 | pluggy | 1.7.0 | MIT |
-| Pygments | 2.21.0 | BSD-2-Clause |
+| Pygments | 2.21.1 | BSD-2-Clause |
 
-This is the direct set and important transitive packages present in the project’s `.venv`; it is not an exhaustive inventory of every operating-system package or optional system library. Python license notices were copied from the installed distribution metadata where available. The `dnspython` installed distribution did not include a license text, so its declared upstream ISC license is identified above without an invented local license file.
+This is the direct set and important transitive packages present in the project’s `.venv`; it is not an exhaustive inventory of every operating-system package or optional system library. Python license notices were copied from the installed distribution metadata where available.
 
 ## Decoder, native libraries, and system packages
 
